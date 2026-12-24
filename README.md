@@ -15,6 +15,10 @@
 
 </div>
 
+## Watch it in under a minute
+
+VIDEO_URL
+
 ## What this is
 
 Seven labs that walk through building software properly, from the first requirement to automated bug hunting. The first three design **TraceVault**, a system that would collect audit logs from many tools and hide personal data. The rest put engineering practices to work on real code.
